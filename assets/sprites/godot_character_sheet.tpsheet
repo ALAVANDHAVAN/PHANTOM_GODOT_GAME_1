@@ -1,0 +1,198 @@
+{
+	"textures": [
+		{
+			"image": "godot_character_sheet.png",
+			"size": {
+				"w": 400,
+				"h": 300
+			},
+			"sprites": [
+				{
+					"filename": "back_01.png",
+					"region": {
+						"x": 2,
+						"y": 2,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "back_mirrored_01.png",
+					"region": {
+						"x": 102,
+						"y": 2,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "front_01.png",
+					"region": {
+						"x": 2,
+						"y": 102,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "front_mirrored_01.png",
+					"region": {
+						"x": 102,
+						"y": 102,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "jump_01.png",
+					"region": {
+						"x": 202,
+						"y": 2,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "jump_mirrored_01.png",
+					"region": {
+						"x": 202,
+						"y": 102,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "stand_01.png",
+					"region": {
+						"x": 2,
+						"y": 202,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "stand_mirrored_01.png",
+					"region": {
+						"x": 102,
+						"y": 202,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "walk_01.png",
+					"region": {
+						"x": 202,
+						"y": 202,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "walk_02.png",
+					"region": {
+						"x": 302,
+						"y": 2,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "walk_mirrored_01.png",
+					"region": {
+						"x": 302,
+						"y": 102,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				},
+				{
+					"filename": "walk_mirrored_02.png",
+					"region": {
+						"x": 302,
+						"y": 202,
+						"w": 96,
+						"h": 96
+					},
+					"margin": {
+						"x": 0,
+						"y": 0,
+						"w": 0,
+						"h": 0
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://free-tex-packer.org",
+		"version": "0.7.0",
+		"format": "RGBA8888",
+	}
+}
