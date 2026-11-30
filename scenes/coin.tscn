@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cs7qc35utytbp"]
+
+[ext_resource type="Texture2D" uid="uid://bb37flqkk63t6" path="res://assets/coins/New Piskel (8).png" id="1_rwqht"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i64fm"]
+atlas = ExtResource("1_rwqht")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_11l1o"]
+atlas = ExtResource("1_rwqht")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qmu2e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i64fm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_11l1o")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qmu2e"]
+radius = 18.0
+
+[node name="Coin" type="Area2D" unique_id=830282631]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1091683634]
+sprite_frames = SubResource("SpriteFrames_qmu2e")
+autoplay = "default"
+frame_progress = 0.636709
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1198814114]
+shape = SubResource("CircleShape2D_qmu2e")
