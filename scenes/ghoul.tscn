@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dm8ll1j6bvb40"]
 
 [ext_resource type="Texture2D" uid="uid://omcg72vvor3l" path="res://assets/enemies/New Piskel (11).png" id="1_jdvld"]
+[ext_resource type="Script" uid="uid://dcckrtewv1slv" path="res://scripts/ghoul.gd" id="1_v81jn"]
 [ext_resource type="PackedScene" uid="uid://bnx8qc0t7e2up" path="res://scenes/killzone.tscn" id="2_v81jn"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ei4jr"]
@@ -22,6 +23,7 @@ animations = [{
 size = Vector2(30, 25)
 
 [node name="Ghoul" type="Node2D" unique_id=1126781026]
+script = ExtResource("1_v81jn")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=78397719]
 sprite_frames = SubResource("SpriteFrames_d17ui")
@@ -32,3 +34,9 @@ autoplay = "default"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1112740686]
 position = Vector2(0, -3.5)
 shape = SubResource("RectangleShape2D_qmu2e")
+
+[node name="RayCastRight" type="RayCast2D" parent="." unique_id=6149328]
+target_position = Vector2(21, -1)
+
+[node name="RayCastLeft" type="RayCast2D" parent="." unique_id=516756554]
+target_position = Vector2(-21, -1)
