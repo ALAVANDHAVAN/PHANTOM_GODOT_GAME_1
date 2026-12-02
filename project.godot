@@ -15,6 +15,14 @@ run/main_scene="uid://dv0c106b6c6bg"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://hlv4l0c8brh1"
+
+[autoload]
+
+Music="*uid://hb1003fncpnr"
+
 [display]
 
 window/stretch/mode="canvas_items"
