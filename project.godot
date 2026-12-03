@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="PHANTOM GAME 1"
-run/main_scene="uid://dv0c106b6c6bg"
+run/main_scene="uid://dgag0i11d7ej5"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

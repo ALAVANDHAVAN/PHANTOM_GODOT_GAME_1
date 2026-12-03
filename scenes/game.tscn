@@ -118,10 +118,10 @@ unique_name_in_owner = true
 script = ExtResource("1_gee14")
 
 [node name="ScoreLabel" type="Label" parent="GameManager" unique_id=1999783406]
-offset_left = 2521.0
-offset_top = -447.0
-offset_right = 2744.0
-offset_bottom = -413.0
+offset_left = 2502.0
+offset_top = -448.0
+offset_right = 2725.0
+offset_bottom = -414.0
 theme_override_colors/font_color = Color(0.05955743, 0.06358695, 0.055145912, 1)
 theme_override_font_sizes/font_size = 24
 text = "Coins Collected: X"
@@ -275,3 +275,15 @@ offset_bottom = -446.0
 theme_override_colors/font_color = Color(0.05955743, 0.06358695, 0.055145912, 1)
 theme_override_font_sizes/font_size = 24
 text = "And you finished it!"
+
+[node name="Label8" type="Label" parent="Labels" unique_id=823528464]
+offset_left = 223.0
+offset_top = -584.0
+offset_right = 741.0
+offset_bottom = -439.0
+theme_override_colors/font_color = Color(0.05955743, 0.06358695, 0.055145912, 1)
+theme_override_font_sizes/font_size = 16
+text = "Don't worry if the music is
+getting lower and lower by the second.
+The farther you move from the starting spot,
+the lesser the volume of the music becomes."
