@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://cljciady1fagb"]
+
+[ext_resource type="Script" uid="uid://bus6wed7qduw6" path="res://scripts/main_menu.gd" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://bugbi715qj6jf" path="res://assets/backgrounds/New Piskel (17).png" id="2_bqqt6"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qmu2e"]
+texture = ExtResource("2_bqqt6")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qmu2e"]
+bg_color = Color(0.021569122, 0.12098292, 0.2585715, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_color = Color(0, 0, 0, 0.4627451)
+shadow_size = 5
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wu84c"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_e7ac0"]
+
+[node name="MainMenu" type="Control" unique_id=2063878478]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ekxnf")
+
+[node name="Panel" type="Panel" parent="." unique_id=1449289902]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_qmu2e")
+
+[node name="Label" type="Label" parent="." unique_id=1494345141]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -332.5
+offset_top = -205.5
+offset_right = 332.5
+offset_bottom = 45.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.34117648, 0.12941177, 0.08627451, 1)
+theme_override_font_sizes/font_size = 184
+text = "ReBirth"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=250054813]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -158.0
+offset_top = 83.875
+offset_right = 158.0
+offset_bottom = 172.125
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.73204905, 0.9054896, 0.85190576, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_qmu2e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_wu84c")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_e7ac0")
+text = "Start Game"
+
+[connection signal="pressed" from="Button" to="." method="_on_start_pressed"]
