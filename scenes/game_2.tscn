@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://v06uhpo6fw5t" path="res://assets/backgrounds/New Piskel (18).png" id="1_r11to"]
 [ext_resource type="PackedScene" uid="uid://bm3lskytoxets" path="res://scenes/player.tscn" id="2_1oiof"]
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1oiof"]
+
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3sm6k"]
 texture = ExtResource("1_r11to")
 0:0/size_in_atlas = Vector2i(2, 2)
@@ -32,6 +34,7 @@ sources/0 = SubResource("TileSetAtlasSource_3sm6k")
 position = Vector2(-2189, 635)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=191055482]
+shape = SubResource("WorldBoundaryShape2D_1oiof")
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1124311092]
 tile_set = SubResource("TileSet_awvba")
