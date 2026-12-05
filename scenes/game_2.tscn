@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://dayr6u3knjoac"]
 
 [ext_resource type="PackedScene" uid="uid://bnx8qc0t7e2up" path="res://scenes/killzone.tscn" id="1_1oiof"]
+[ext_resource type="Script" uid="uid://ce373ppp0w83t" path="res://scripts/game_manager.gd" id="1_f674i"]
 [ext_resource type="Texture2D" uid="uid://v06uhpo6fw5t" path="res://assets/backgrounds/New Piskel (18).png" id="1_r11to"]
 [ext_resource type="PackedScene" uid="uid://bm3lskytoxets" path="res://scenes/player.tscn" id="2_1oiof"]
-
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1oiof"]
+[ext_resource type="PackedScene" uid="uid://dm8ll1j6bvb40" path="res://scenes/ghoul.tscn" id="5_wjphx"]
+[ext_resource type="PackedScene" uid="uid://cs7qc35utytbp" path="res://scenes/coin.tscn" id="6_so0bb"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3sm6k"]
 texture = ExtResource("1_r11to")
@@ -28,13 +29,23 @@ texture = ExtResource("1_r11to")
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_3sm6k")
 
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_1oiof"]
+
 [node name="Game2" type="Node2D" unique_id=2136246690]
 
-[node name="Killzone" parent="." unique_id=1246209854 instance=ExtResource("1_1oiof")]
-position = Vector2(-2189, 635)
+[node name="GameManager" type="Node" parent="." unique_id=1620903422]
+unique_name_in_owner = true
+script = ExtResource("1_f674i")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=191055482]
-shape = SubResource("WorldBoundaryShape2D_1oiof")
+[node name="ScoreLabel" type="Label" parent="GameManager" unique_id=1105222888]
+offset_left = 247.0
+offset_top = 252.0
+offset_right = 470.0
+offset_bottom = 286.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "Coins Collected: X"
+horizontal_alignment = 1
 
 [node name="TileMap" type="TileMap" parent="." unique_id=1124311092]
 tile_set = SubResource("TileSet_awvba")
@@ -48,4 +59,22 @@ layer_1/tile_data = PackedInt32Array(786263, 131072, 0, 720727, 131072, 0, 65519
 position = Vector2(-2641, -26)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=9078154]
+zoom = Vector2(2, 2)
 limit_bottom = 563
+
+[node name="Killzone2" parent="." unique_id=1246209854 instance=ExtResource("1_1oiof")]
+position = Vector2(-2189, 635)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone2" unique_id=191055482]
+shape = SubResource("WorldBoundaryShape2D_1oiof")
+
+[node name="Ghoul" parent="." unique_id=1126781026 instance=ExtResource("5_wjphx")]
+position = Vector2(-359, 449)
+
+[node name="Coins" type="Node" parent="." unique_id=451983733]
+
+[node name="Coin" parent="Coins" unique_id=830282631 instance=ExtResource("6_so0bb")]
+position = Vector2(-842, 335)
+
+[node name="Coin2" parent="Coins" unique_id=1417493622 instance=ExtResource("6_so0bb")]
+position = Vector2(-95, 442)
