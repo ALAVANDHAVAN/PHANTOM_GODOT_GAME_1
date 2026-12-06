@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://bduiw57k5xghm"]
+
+[ext_resource type="Script" uid="uid://ee86qyk828yp" path="res://scripts/skeleton.gd" id="1_ivqcw"]
+[ext_resource type="Texture2D" uid="uid://omcg72vvor3l" path="res://assets/enemies/New Piskel (11).png" id="2_bnirc"]
+[ext_resource type="PackedScene" uid="uid://bnx8qc0t7e2up" path="res://scenes/killzone.tscn" id="3_5pgwy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssl1b"]
+atlas = ExtResource("2_bnirc")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qmu2e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ssl1b")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qmu2e"]
+size = Vector2(30, 30)
+
+[node name="Skeleton" type="Node2D" unique_id=1973187681]
+script = ExtResource("1_ivqcw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1926220406]
+sprite_frames = SubResource("SpriteFrames_qmu2e")
+autoplay = "default"
+
+[node name="Killzone" parent="." unique_id=1246209854 instance=ExtResource("3_5pgwy")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=306247786]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_qmu2e")
+
+[node name="RayCastLeft" type="RayCast2D" parent="." unique_id=903969810]
+target_position = Vector2(-20, 0)
+
+[node name="RayCastRight" type="RayCast2D" parent="." unique_id=116044078]
+target_position = Vector2(20, 1)

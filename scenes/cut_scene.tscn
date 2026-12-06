@@ -453,7 +453,7 @@ text = "You:"
 visible = false
 offset_left = 414.0
 offset_top = 149.0
-offset_right = 454.0
+offset_right = 517.0
 offset_bottom = 172.0
 text = "AAAAHHHHH"
 
@@ -469,9 +469,9 @@ But..."
 [node name="Label6" type="Label" parent="." unique_id=1237058352]
 offset_left = 315.0
 offset_top = -42.0
-offset_right = 584.0
+offset_right = 593.0
 offset_bottom = 59.0
-text = "You, somhow, got a second chance
+text = "You, somehow, got a second chance
  to come back alive.
  But in order to, you have to 
 pass some challenges."
@@ -488,8 +488,8 @@ text = "Welcome To..."
 [node name="Label8" type="Label" parent="." unique_id=726989457]
 offset_left = 332.0
 offset_top = -133.0
-offset_right = 372.0
-offset_bottom = -110.0
+offset_right = 563.0
+offset_bottom = -45.0
 theme_override_colors/font_color = Color(0.19363075, 0.0037346033, 0.07512408, 1)
 theme_override_font_sizes/font_size = 64
 text = "ReBirth"
