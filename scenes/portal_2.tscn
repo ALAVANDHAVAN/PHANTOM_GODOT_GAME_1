@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bp170ppbfdmi8"]
+
+[ext_resource type="Script" uid="uid://dnjtxtvwp13h1" path="res://scripts/portal_2.gd" id="1_4dnlp"]
+[ext_resource type="Texture2D" uid="uid://4bv5f1qky0ab" path="res://assets/portal/New Piskel (22).png" id="2_l0r4i"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2yxr6"]
+atlas = ExtResource("2_l0r4i")
+region = Rect2(0, 0, 100, 100)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qmu2e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2yxr6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d17ui"]
+size = Vector2(100, 99)
+
+[node name="Portal2" type="Area2D" unique_id=1697079119]
+collision_mask = 2
+script = ExtResource("1_4dnlp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=775451162]
+sprite_frames = SubResource("SpriteFrames_qmu2e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=883107160]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_d17ui")
+
+[node name="Timer" type="Timer" parent="." unique_id=867858572]
