@@ -165,3 +165,5 @@ position = Vector2(1720, -538)
 
 [node name="Portal2" parent="." unique_id=1697079119 instance=ExtResource("10_b4gt0")]
 position = Vector2(1498, -797)
+
+[connection signal="body_entered" from="Portal2" to="GameManager" method="_on_portal_2_body_entered"]
