@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://c3v3joobe4x6v"]
+
+[ext_resource type="Texture2D" uid="uid://4bv5f1qky0ab" path="res://assets/portal/New Piskel (22).png" id="1_0hmh4"]
+[ext_resource type="Script" uid="uid://c5luisv5qugb7" path="res://scripts/you_died.gd" id="1_qk8dk"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_awvba"]
+texture = ExtResource("1_0hmh4")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6pi8g"]
+bg_color = Color(0.29803923, 0.2509804, 0, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d17ui"]
+
+[node name="You_Died" type="Control" unique_id=642197684]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qk8dk")
+
+[node name="Panel" type="Panel" parent="." unique_id=608245794]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_awvba")
+
+[node name="Label" type="Label" parent="." unique_id=773989782]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -354.5
+offset_top = 104.0
+offset_right = 354.5
+offset_bottom = 279.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 128
+text = "YOU DIED!!!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1074249207]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -158.25
+offset_top = 20.0
+offset_right = 158.25
+offset_bottom = 92.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.74205786, 0.72781587, 0.9938398, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_6pi8g")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d17ui")
+text = "Main Menu"
+
+[node name="Button2" type="Button" parent="." unique_id=116573295]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -158.25
+offset_top = 156.0
+offset_right = 158.25
+offset_bottom = 228.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.74205786, 0.72781587, 0.9938398, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(0.95, 0.95, 0.95, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_6pi8g")
+theme_override_styles/hover = SubResource("StyleBoxFlat_d17ui")
+text = "Play Again"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

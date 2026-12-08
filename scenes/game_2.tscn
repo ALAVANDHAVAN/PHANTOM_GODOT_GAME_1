@@ -42,10 +42,10 @@ unique_name_in_owner = true
 script = ExtResource("1_f674i")
 
 [node name="ScoreLabel" type="Label" parent="GameManager" unique_id=1105222888]
-offset_left = 2647.0
-offset_top = 156.0
-offset_right = 2870.0
-offset_bottom = 190.0
+offset_left = 1576.0
+offset_top = -719.0
+offset_right = 1799.0
+offset_bottom = -685.0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_font_sizes/font_size = 24
 text = "Coins Collected: X"
