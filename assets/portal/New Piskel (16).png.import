@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bicaj1kol2j5y"
-path="res://.godot/imported/New Piskel (16).png-a2b613fc3a4d5034ca87c560b26c36de.ctex"
+path="res://.godot/imported/New Piskel (16).png-5e9da9a8632a36a5f6f2768d054b2271.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/portals/New Piskel (16).png"
-dest_files=["res://.godot/imported/New Piskel (16).png-a2b613fc3a4d5034ca87c560b26c36de.ctex"]
+source_file="res://assets/portal/New Piskel (16).png"
+dest_files=["res://.godot/imported/New Piskel (16).png-5e9da9a8632a36a5f6f2768d054b2271.ctex"]
 
 [params]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c4fg0kepu8lie"]
 
 [ext_resource type="Script" uid="uid://dftc5irasgxha" path="res://portal.gd" id="1_1ffj6"]
-[ext_resource type="Texture2D" uid="uid://bicaj1kol2j5y" path="res://assets/portal/New Piskel (16).png" id="2_jr6l0"]
+[ext_resource type="Texture2D" path="res://assets/portal/New Piskel (16).png" id="2_jr6l0"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d4jfq"]
 atlas = ExtResource("2_jr6l0")

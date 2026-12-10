@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dul3g64itrxfi"
-path="res://.godot/imported/New Piskel (23).png-546cd440a4df65e11ebfc9da0cba8829.ctex"
+uid="uid://bfldhwhn4aeqb"
+path="res://.godot/imported/New Piskel (24).png-d68b1fa8817421cf2c16692ebd6422d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/portals/New Piskel (23).png"
-dest_files=["res://.godot/imported/New Piskel (23).png-546cd440a4df65e11ebfc9da0cba8829.ctex"]
+source_file="res://assets/portal/New Piskel (24).png"
+dest_files=["res://.godot/imported/New Piskel (24).png-d68b1fa8817421cf2c16692ebd6422d4.ctex"]
 
 [params]
 
