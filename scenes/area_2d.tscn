@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cuuolorvn10am"]
+
+[ext_resource type="Script" uid="uid://bw72jp2ojw48s" path="res://scripts/area_2d.gd" id="1_nhxoo"]
+[ext_resource type="Texture2D" uid="uid://4bv5f1qky0ab" path="res://assets/portal/New Piskel (22).png" id="1_svk5y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qmu2e"]
+size = Vector2(100, 102)
+
+[node name="Area2D" type="Area2D" unique_id=1728263982]
+collision_mask = 2
+script = ExtResource("1_nhxoo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2140213233]
+texture = ExtResource("1_svk5y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1181827613]
+shape = SubResource("RectangleShape2D_qmu2e")
+
+[node name="Timer" type="Timer" parent="." unique_id=1569248422]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

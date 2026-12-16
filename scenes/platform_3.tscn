@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://c46rgjbs0cm4r"]
+
+[ext_resource type="Texture2D" uid="uid://bqyqo4434urn2" path="res://assets/platforms/New Piskel (26).png" id="1_8j3wx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qmu2e"]
+size = Vector2(98, 35)
+
+[node name="AnimatableBody2D" type="AnimatableBody2D" unique_id=1016385985]
+collision_mask = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=163007631]
+texture = ExtResource("1_8j3wx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=443585060]
+position = Vector2(-2, -6.5)
+shape = SubResource("RectangleShape2D_qmu2e")
+one_way_collision = true

@@ -1,0 +1,125 @@
+[gd_scene format=3 uid="uid://c5tioo3ctki1l"]
+
+[ext_resource type="Texture2D" uid="uid://bfldhwhn4aeqb" path="res://assets/portal/New Piskel (24).png" id="1_eglaa"]
+[ext_resource type="Script" uid="uid://b2pr5c1tgnbxk" path="res://scripts/you_have_finished.gd" id="1_imtw2"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w3wba"]
+texture = ExtResource("1_eglaa")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvppi"]
+bg_color = Color(0.2642084, 0.24150163, 0.09466956, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+shadow_size = 3
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vrvtq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f47po"]
+bg_color = Color(0.36212423, 0.29152563, 0.06908972, 1)
+corner_radius_top_left = 32
+corner_radius_top_right = 32
+corner_radius_bottom_right = 32
+corner_radius_bottom_left = 32
+corner_detail = 20
+shadow_size = 3
+shadow_offset = Vector2(3, 3)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6j3y7"]
+
+[node name="you_have_finished" type="Control" unique_id=964823697]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_imtw2")
+
+[node name="Label" type="Label" parent="." unique_id=1836542390]
+z_index = 5
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -442.0
+offset_top = -196.0
+offset_right = 442.0
+offset_bottom = -108.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.25203696, 0.40305543, 0.5272537, 1)
+theme_override_font_sizes/font_size = 64
+text = "You Have Finished the Game"
+
+[node name="Label2" type="Label" parent="." unique_id=606358720]
+z_index = 5
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -187.5
+offset_top = -22.5
+offset_right = 187.5
+offset_bottom = 22.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.33847252, 0.581175, 0.7421954, 1)
+theme_override_font_sizes/font_size = 32
+text = "but this is just the beginning...of the end"
+
+[node name="Panel" type="Panel" parent="." unique_id=776841304]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_w3wba")
+
+[node name="Button" type="Button" parent="." unique_id=668130647]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 136.0
+offset_top = 120.5
+offset_right = 232.0
+offset_bottom = 247.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_kvppi")
+theme_override_styles/hover = SubResource("StyleBoxFlat_vrvtq")
+text = "Main Menu"
+
+[node name="Button2" type="Button" parent="." unique_id=1403992512]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -265.0
+offset_top = 120.5
+offset_right = -151.0
+offset_bottom = 247.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.92941177, 0, 0, 1)
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_f47po")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6j3y7")
+text = "Restart Game"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
