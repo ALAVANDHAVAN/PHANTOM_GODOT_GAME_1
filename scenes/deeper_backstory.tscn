@@ -59,15 +59,24 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -212.5
-offset_top = -110.5
-offset_right = 212.5
-offset_bottom = -65.5
+offset_left = -342.5
+offset_top = -138.5
+offset_right = 342.5
+offset_bottom = 168.5
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_colors/font_color = Color(0, 0, 0, 1)
-theme_override_font_sizes/font_size = 32
-text = "I have to add more to this..."
+theme_override_colors/font_color = Color(0.58184916, 0.34934238, 6.738305e-07, 1)
+theme_override_font_sizes/font_size = 20
+text = "Your name is Victor Roman. You have just gotten a pay raise
+in the company you work for: Google. This was the fateful day that
+you jumped up in joy and fell into a deep rift. While going down, you
+swore you remembered no rift being there when you were jumping.
+So what could have happened...
+
+Suddenly, you fall into a sort of...game? You travel across lands and get
+past many worlds, only to finally be met by something really strange.
+And suddenly, the worst part isn't that you are trapped there , it is that
+you don't know what awaits you now..."
 
 [node name="Button" type="Button" parent="." unique_id=2141354060]
 layout_mode = 1
@@ -77,9 +86,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -158.0
-offset_top = 35.875
+offset_top = 179.875
 offset_right = 158.0
-offset_bottom = 124.125
+offset_bottom = 268.125
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.9746184, 0.84629303, 0.55874723, 1)
